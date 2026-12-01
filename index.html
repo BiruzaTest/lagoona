@@ -4,18 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Лагуна сеть отелей</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <div class="header-top">
+  <header class="section header">
+    <div class="container header-container">
+      <div class="header-top flex">
         <a href="#" class="header-logo"><img src="img/logo.png" alt="Логотип компании Лагуна"></a>
         <a href="tel:+74953225448" class="header-phone">+7-495-322-54-48</a>
-        <a href="#" class="header-entrance"></a>
+        <a href="#" class="header-entrance">Личный кабинет</a>
       </div>
-      <div class="header-bottom">
+      <div class="header-bottom flex">
         <nav class="header-nav">
-          <ul list-reset  class="header-nav-list">
+          <ul class="list-reset header-nav-list flex">
             <li class="header-nav-item"><a href="#about-us" class="header-nav-link">О нас</a></li>
             <li class="header-nav-item"><a href="#services" class="header-nav-link">Услуги</a></li>
             <li class="header-nav-item"><a href="#advantages" class="header-nav-link">Преимущества</a></li>
@@ -24,44 +26,43 @@
             <li class="header-nav-item"><a href="#contacts" class="header-nav-link">Контакты</a></li>
           </ul>
         </nav>
-        <a href="#wont-tour" class="header-wont-tour">Хочу тур</a>
-        <button class="header-callback">Обратный звонок</button>
+        <a href="#wont-tour" class="btn-lagoona">Хочу тур</a>
+        <button class="btn-reset btn-lagoona header-callback">Обратный звонок</button>
       </div>
     </div>
   </header>
 
   <main class="main">
-    <section id="special" class="special">
+    <section id="special" class="section special">
       <div class="container">
         <h2 class="section-title">Спецпредложения</h2>
-        <div class="special-left">
-          <ul list-reset  class="special-list">
+        <div class="special-container flex">
+          <ul class="list-reset special-list flex">
             <li class="special-list-item">
-              <article class="special-preview-small">
+              <article class="special-preview-small flex special-preview-1">
                 <h3 class="special-preview-title">Мальдивские острова</h3>
-                <span class="special-preview-price">от 55 000р</span>
+                <div class="special-preview-price">от 55 000р</div>
                 <a href="#" class="special-preview-detailed">Подробнее</a>
               </article>
             </li>
             <li class="special-list-item">
-              <article class="special-preview-small">
-                <h3 class="special-preview-title">Горящий тур на остров Крит</h3>
-                <span class="special-preview-price">от 30 000р</span>
+              <article class="special-preview-small flex special-preview-2">
+                <h3 class="special-preview-title">Горящий<br>тур на остров Крит</h3>
+                <div class="special-preview-price">от 30 000р</div>
                 <a href="#" class="special-preview-detailed">Подробнее</a>
               </article>
             </li>
           </ul>
-        </div>
-        <div class="special-right">
-          <article class="special-preview-big">
+          <article class="special-preview-big flex special-preview-3">
             <h3 class="special-preview-title-big">Номера категории люкс</h3>
-            <span class="special-preview-price-big">от 5 000</span>
+            <div class="special-preview-price-big">от 5 000</div>
             <a href="#" class="special-preview-detailed">Подробнее</a>
           </article>
         </div>
+
       </div>
     </section>
-    <section id="about-us" class="about-us">
+    <section id="about-us" class="section about-us">
       <div class="container">
         <h1 class="section-title">О нас</h1>
         <p class="about-us-descr">
@@ -69,92 +70,93 @@
         </p>
       </div>
     </section>
-    <section id="services" class="services">
+    <section id="services" class="section services">
       <div class="container">
         <h2 class="section-title">Услуги</h2>
-        <ul list-reset  class="services-list">
+        <ul class="list-reset services-list flex">
           <li class="services-list-item">
-            <article class="services-preview">
+            <article class="services-preview servises-1">
               <a href="" class="services-link">Эксклюзивное обслуживание</a>
               <p class="services-descr">Равным образом постоянный количественный рост и&nbsp;сфера нашей активности</p>
             </article>
           </li>
           <li class="services-list-item">
-            <article class="services-preview">
+            <article class="services-preview servises-2">
               <a href="" class="services-link">Аренда банкетных залов</a>
               <p class="services-descr">Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм</p>
             </article>
           </li>
           <li class="services-list-item">
-            <article class="services-preview">
+            <article class="services-preview servises-3">
               <a href="" class="services-link">Сауны, бассейны, бани, фитнес-залы</a>
               <p class="services-descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
             </article>
           </li>
           <li class="services-list-item">
-            <article class="services-preview">
+            <article class="services-preview servises-4">
               <a href="" class="services-link">Охраняемые автомобильные стоянки</a>
               <p class="services-descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
             </article>
           </li>
+          
         </ul>
       </div>
     </section>
-    <section id="advantages" class="advantages">
+    <section id="advantages" class="section advantages">
       <div class="container">
         <h2 class="section-title">Преимущества</h2>
-        <ul list-reset  class="advantages-list">
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+        <ul class="list-reset flex advantages-list">
+          <li class="advantages-list-item advantages-1">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Идейные соображения высшего порядка,а&nbsp;также постоянный количественный рост
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-2">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Значимость этих проблем настолько очевидна, что вопрос остаётся открытым
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-3">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Таким образом реализация плановых заданий играет важную роль для понимания
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-4">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Повседневная практика показывает, что сложившаяся структура организации
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-5">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Равным образом рамки и&nbsp;место обучения кадров способствует подготовки сотрудника
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-6">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Консультация с&nbsp;активом влечёт за&nbsp;собой процесс внедрения услуг нашего сервиса
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-7">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Повседневная практика показывает, что дальнейшее развитие различных
               </p>
             </div>
           </li>
-          <li class="advantages-list-item">
-            <div class="advatages-descr advantages-1">
+          <li class="advantages-list-item advantages-8">
+            <div class="advatages-descr">
               <p class="advantages-text">
                 Значимость этого настолько очевидна, что консультация наших экспертов помогает
               </p>
@@ -163,283 +165,250 @@
         </ul>
       </div>
     </section>
-    <section id="placement" class="placement">
+    <section id="placement" class="section placement">
       <div class="container">
         <h2 class="section-title">Размещение</h2>
-        <ul list-reset class="placement-list">
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+        <ul class="list-reset flex placement-list">
+          <li class="placement-list-item placement-1">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
               <h3 class="placement-name">Lagoona española</h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-2">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-3">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-4">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-5">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-6">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-7">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
+          <li class="placement-list-item placement-8">
+            <article class="placement-preview flex">
+              <div class="placement-descr flex">
+                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
                 <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+              <h3 class="placement-name">Lagoona española</h3>
+              <span class="placement-country gray">Барселона, Испания</span>
+              <button class="btn-reset btn-lagoona">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                </div>
-              </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
-            </article>
-          </li>
-          <li class="placement-list-item">
-            <article class="placement-preview">
-              <div class="placement-descr">
-                <p class="placement-price"></p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path fill="#e9e9e9" d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                </div>
-              </div>
-              <h3 class="placement-name"></h3>
-              <span class="country">Барселона, Испания</span>
-              <button class="placement-rooms">Номера</button>
+          <li class="placement-list-item placement-9">
+            <article class="placement-preview placement-all-variants flex">
+              <a href="#" class="placement-variants">Посмотреть все варианты</a>
             </article>
           </li>
         </ul>
       </div>
     </section>
-    <section id="wont-tour" class="wont-tour">
-      <div class="container">
-        <div class="wont-tour-container">
-          <h2 class="section-title">Хочу тур</h2>
-          <form action="" class="wont-tour-form">
-            <table border="1">
-              <thead>
-                <tr>
-                  <th>Город вылета</th>
-                  <th>Страна</th>
-                  <th>Дата прибытия</th>
-                  <th>Ночей</th>
-                  <th>Туристы</th>
-                  <th><button>Найти</button></th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><select name="" id=""></select></td>
-                  <td><select name="" id=""></select></td>
-                  <td></td>
-                  <td></td>
-                  <td></td>
-                  <td></td>
-                </tr>
-              </tbody>
-            </table>
-          </form>
-        </div>
+    <section id="wont-tour" class="section wont-tour">
+      <div class="container wont-tour-container">
+        <h2 class="section-title">Хочу тур</h2>
+        <form action="" class="wont-tour-form">
+          <table class="wont-tour-table">
+            <thead>
+              <tr>
+                <th class="wont-tour-caption">Город вылета</th>
+                <th class="wont-tour-caption">Страна</th>
+                <th class="wont-tour-caption">Дата прибытия</th>
+                <th class="wont-tour-caption">Ночей</th>
+                <th class="wont-tour-caption">Туристы</th>
+                <th class="wont-tour-caption"><button class="btn-reset btn-lagoona">Найти</button></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><select name="" id=""></select></td>
+                <td><select name="" id=""></select></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </form>
       </div>
     </section>
-    <section id="contacts" class="contacts">
+    <section id="contacts" class="section contacts">
       <div class="container">
         <h2 class="section-title">Контакты</h2>
-        <div class="contacts-container">
+        <div class="contacts-container flex">
           <div class="contacts-container-left">
             <address class="contacts-addres">
-              <table border="1" class="contacts-table">
-                <tr>
-                  <td class="contacts-td-strong">Адрес</td>
-                  <td class="contacts-td-data">Москва, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</td>
+              <table class="contacts-table">
+                <tr class="contacts-tr-margins">
+                  <td class="contacts-td-strong contacts-first">Адрес</td>
+                  <td class="contacts-td-data contacts-first">Москва, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</td>
                 </tr>
-                <tr class="contacts-tr-line"></tr>
+                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
                 <tr>
                   <td class="contacts-td-strong">Телефоны</td>
                   <td class="contacts-td-data">
-                    <a href="tel:+74995356434" class="contacts-phone">+7 499 535-64-34</a>
-                    <a href="tel:+74950050544" class="contacts-phone">+7 495 005-05-44</a>
+                    <a href="tel:+74995356434" class="link-lagoona">+7 499 535-64-34</a>
+                    <a href="tel:+74950050544" class="link-lagoona">+7 495 005-05-44</a>
                   </td>
                 </tr>
-                <tr class="contacts-tr-line"></tr>
+                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
                 <tr>
                   <td class="contacts-td-strong">Email</td>
                   <td class="contacts-td-data">
-                    <a href="mailto:lg.oona@mail.ru" class="contacts-mail">lg.oona@mail.ru</a>
+                    <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a>
                     <div class="contacts-mail-descr">по&nbsp;вопросам бронирования</div>
-                    <a href="mailto:lg.oona@mail.ru" class="contacts-mail">lg.oona@mail.ru</a>
+                    <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a>
                     <div class="contacts-mail-descr">по&nbsp;вопросам сотрудничества</div>
                   </td>
                 </tr>
-                <tr class="contacts-tr-line"></tr>
+                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
                 <tr>
                   <td class="contacts-td-strong">График</td>
                   <td class="contacts-td-data">Понедельник-пятница, с&nbsp;10:00 до&nbsp;19:00</td>
                 </tr>
-                <tr class="contacts-tr-line"></tr>
+                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
                 <tr>
-                  <td><button class="contacts-table-route">Построить маршрут</button></td>
-                  <td></td>
+                  <td colspan="2" class="contacts-td-data"><button class="btn-reset btn-lagoona contacts-btn">Построить&nbsp;маршрут</button></td>
                 </tr>
-                <tr class="contacts-tr-line"></tr>
               </table>
             </address>
           </div>
-          <div class="contacts-container-right"></div>
+          <div class="contacts-container-right">&nbsp;</div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container container-footer">
+  <footer class="section footer">
+    <div class="container container-footer flex">
       <div class="footer-descr">
         <p class="footer-copyright">&copy;&nbsp;2012&ndash;2020 Управляющая компания Объединённой сети &laquo;Лагуна Хотелс&raquo;</p>
         <p class="footer-text">Представленная на&nbsp;сайте информация носит справочный характер и&nbsp;не&nbsp;является публичной офертой</p>
-        <a href="#" class="footer-contract">Пользовательское соглашение</a>
+        <a href="#" class="link-lagoona">Пользовательское соглашение</a>
       </div>
       <addres class="footer-addres">
         <p class="footer-addres-text">11710, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</p>
         <div class="footer-phons">
-          <a href="tel:+74995356434" class="footer-link">+7 499 535-64-34</a>
-          <a href="tel:+74950050544" class="footer-link">+7 495 005-05-44</a>
+          <a href="tel:+74995356434" class="link-lagoona">+7 499 535-64-34</a><br>
+          <a href="tel:+74950050544" class="link-lagoona">+7 495 005-05-44</a>
         </div>
         <div class="footer-mail">
-          <a href="mailto:lg.oona@mail.ru" class="footer-link">lg.oona@mail.ru</a>
-          <a href="mailto:hotels.ln@mail.ru" class="footer-link">hotels.ln@mail.ru</a>
+          <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a><br>
+          <a href="mailto:hotels.ln@mail.ru" class="link-lagoona">hotels.ln@mail.ru</a>
         </div>
       </addres>
       <div class="contacts-messengers">
-        <ul class="contacts-list">
+        <ul class="list-reset contacts-list">
           <li class="contacts-list-item"></li>
           <li class="contacts-list-item"></li>
           <li class="contacts-list-item"></li>
