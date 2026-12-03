@@ -314,28 +314,43 @@
     <section id="wont-tour" class="section wont-tour">
       <div class="container wont-tour-container">
         <h2 class="section-title">Хочу тур</h2>
-        <form action="#" class="wont-tour-form">
+        <form action="https://httpbin.org/post" class="wont-tour-form" method="post">
           <table class="wont-tour-table">
-            <thead>
               <tr>
-                <th class="wont-tour-caption">Город вылета</th>
-                <th class="wont-tour-caption">Страна</th>
-                <th class="wont-tour-caption">Дата прибытия</th>
-                <th class="wont-tour-caption">Ночей</th>
-                <th class="wont-tour-caption">Туристы</th>
-                <th class="wont-tour-caption"><button class="btn-reset btn-lagoona">Найти</button></th>
+                <td class="wont-tour-caption">Город вылета</td>
+                <td class="wont-tour-caption">Страна</td>
+                <td class="wont-tour-caption">Дата прибытия</td>
+                <td class="wont-tour-caption">Ночей</td>
+                <td class="wont-tour-caption">Туристы</td>
+                <td class="wont-tour-caption" rowspan="2"><button class="btn-reset btn-lagoona wont-tour-btn">Найти</button></td>
               </tr>
-            </thead>
-            <tbody>
               <tr>
-                <td><select name="1" id="1"></select></td>
-                <td><select name="2" id="2"></select></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
+                <td class="wont-tour-td">
+                  <select name="city" class="wont-tour-form-city">
+                    <option value="moscow">Москва</option>
+                    <option value="spb" selected>Санкт-Петербург</option>
+                    <option value="cairo">Каир</option>
+                    <option value="antalya">Анталия</option>
+                    <option value="limassol">Лимассол</option>
+                    <option value="kyiv">Киев</option>
+                    <option value="minsk">Минск</option>
+                  </select>
+                </td>
+                <td class="wont-tour-td">
+                  <select name="country" class="wont-tour-form-country">
+                    <option value="russia">Россия</option>
+                    <option value="egipt">Египет</option>
+                    <option value="turkey">Турция</option>
+                    <option value="sуprus">Кипр</option>
+                    <option value="ukraine">Украина</option>
+                    <option value="belarus">Белоруссия</option>
+                  </select>
+                </td>
+                <td class="wont-tour-td"><input type="date" name="date" class="wont-tour-form-date"></td>
+                <td class="wont-tour-td"><input type="number" name="nights" value="1" min="1" max="21" class="wont-tour-form-nights"></td>
+                <td class="wont-tour-td"><input type="number" name="tourists" value="1" min="1" max="6" class="wont-tour-form-tourists"></td>
+                
               </tr>
-            </tbody>
           </table>
         </form>
       </div>
