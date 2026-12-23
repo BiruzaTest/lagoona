@@ -9,25 +9,25 @@
 </head>
 <body>
   <header class="section header">
-    <div class="container header-container">
-      <div class="header-top flex">
-        <a href="#" class="header-logo"><img src="img/logo.png" alt="Логотип компании Лагуна"></a>
-        <a href="tel:+74953225448" class="header-phone">+7-495-322-54-48</a>
-        <a href="#" class="header-entrance">Личный кабинет</a>
+    <div class="container header__container">
+      <div class="header__top flex">
+        <a href="#" class="header__logo" aria-label="Логотип компании Лагуна"><img src="img/logo.png" alt="Логотип компании Лагуна"></a>
+        <a href="tel:+74953225448" class="header__phone">+7-495-322-54-48</a>
+        <a href="#" class="header__entrance">Личный кабинет</a>
       </div>
-      <div class="header-bottom flex">
-        <nav class="header-nav">
-          <ul class="list-reset header-nav-list flex">
-            <li class="header-nav-item"><a href="#about-us" class="header-nav-link">О нас</a></li>
-            <li class="header-nav-item"><a href="#services" class="header-nav-link">Услуги</a></li>
-            <li class="header-nav-item"><a href="#advantages" class="header-nav-link">Преимущества</a></li>
-            <li class="header-nav-item"><a href="#placement" class="header-nav-link">Размещение</a></li>
-            <li class="header-nav-item"><a href="#" class="header-nav-link">Блог</a></li>
-            <li class="header-nav-item"><a href="#contacts" class="header-nav-link">Контакты</a></li>
+      <div class="header__bottom flex">
+        <nav class="header__nav nav">
+          <ul class="list-reset nav__list flex">
+            <li class="nav__item"><a href="#about-us" class="nav__link">О нас</a></li>
+            <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+            <li class="nav__item"><a href="#advantages" class="nav__link">Преимущества</a></li>
+            <li class="nav__item"><a href="#placement" class="nav__link">Размещение</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Блог</a></li>
+            <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
           </ul>
         </nav>
-        <a href="#wont-tour" class="btn-lagoona">Хочу тур</a>
-        <button class="btn-reset btn-lagoona header-callback">Обратный звонок</button>
+        <a href="#wont-tour" class="btn">Хочу тур</a>
+        <button class="header__callback btn-reset btn">Обратный звонок</button>
       </div>
     </div>
   </header>
@@ -35,129 +35,127 @@
   <main class="main">
     <section id="special" class="section special">
       <div class="container">
-        <h2 class="section-title">Спецпредложения</h2>
-        <div class="special-container flex">
-          <ul class="list-reset special-list flex">
-            <li class="special-list-item">
-              <article class="special-preview-small flex special-preview-1">
-                <h3 class="special-preview-title">Мальдивские острова</h3>
-                <div class="special-preview-price">от 55 000р</div>
-                <a href="#" class="special-preview-detailed">Подробнее</a>
+        <h2 class="special__title section-title">Спецпредложения</h2>
+        <div class="special__wrapper flex">
+          <ul class="special__list list-reset flex">
+            <li class="special__item">
+              <article class="article article--small article--preview-1 flex">
+                <h3 class="article__title">Мальдивские острова</h3>
+                <div class="article__price">от 55 000р</div>
+                <a href="#" class="article__detailed">Подробнее</a>
               </article>
             </li>
-            <li class="special-list-item">
-              <article class="special-preview-small flex special-preview-2">
-                <h3 class="special-preview-title">Горящий<br>тур на остров Крит</h3>
-                <div class="special-preview-price">от 30 000р</div>
-                <a href="#" class="special-preview-detailed">Подробнее</a>
+            <li class="special__item">
+              <article class="article article--small article--preview-2 flex">
+                <h3 class="article__title">Горящий<br>тур на остров Крит</h3>
+                <div class="article__price">от 30 000р</div>
+                <a href="#" class="article__detailed">Подробнее</a>
               </article>
             </li>
           </ul>
-          <article class="special-preview-big flex special-preview-3">
-            <h3 class="special-preview-title-big">Номера категории люкс</h3>
-            <div class="special-preview-price-big">от 5 000</div>
-            <a href="#" class="special-preview-detailed">Подробнее</a>
+          <article class="article article--big article--preview-3 flex">
+            <h3 class="article__title article__title--big">Номера категории люкс</h3>
+            <div class="article__price article__price--big">от 5 000</div>
+            <a href="#" class="article__detailed">Подробнее</a>
           </article>
         </div>
-
       </div>
     </section>
     <section id="about-us" class="section about-us">
       <div class="container">
-        <h1 class="section-title">О нас</h1>
-        <p class="about-us-descr">
+        <h1 class="about-us__title section-title">О нас</h1>
+        <p class="about-us__descr">
           Идейные соображения высшего порядка, а&nbsp;также сложившаяся структура организации влечёт за&nbsp;собой процесс внедрения и&nbsp;модернизации системы обучения кадров, соответствует насущным потребностям. Идейные соображения высшего порядка, а&nbsp;также дальнейшее развитие различных форм деятельности представляет собой интересный эксперимент проверки системы обучения кадров, соответствует насущным потребностям. Равным образом сложившаяся структура организации требуют определения и&nbsp;уточнения существенных финансовых и&nbsp;административных условий.
         </p>
       </div>
     </section>
     <section id="services" class="section services">
       <div class="container">
-        <h2 class="section-title">Услуги</h2>
-        <ul class="list-reset services-list flex">
-          <li class="services-list-item">
-            <article class="services-preview servises-1">
-              <h3><a href="" class="services-link">Эксклюзивное обслуживание</a></h3>
-              <p class="services-descr">Равным образом постоянный количественный рост и&nbsp;сфера нашей активности</p>
+        <h2 class="services__title section-title">Услуги</h2>
+        <ul class="services__list list-reset flex">
+          <li class="services__item">
+            <article class="article-services article-services--1">
+              <h3><a href="#" class="article-services__link">Эксклюзивное обслуживание</a></h3>
+              <p class="article-services__descr">Равным образом постоянный количественный рост и&nbsp;сфера нашей активности</p>
             </article>
           </li>
-          <li class="services-list-item">
-            <article class="services-preview servises-2">
-              <h3><a href="" class="services-link">Аренда банкетных залов</a></h3>
-              <p class="services-descr">Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм</p>
+          <li class="services__item">
+            <article class="article-services article-services--2">
+              <h3><a href="#" class="article-services__link">Аренда банкетных залов</a></h3>
+              <p class="article-services__descr">Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм</p>
             </article>
           </li>
-          <li class="services-list-item">
-            <article class="services-preview servises-3">
-              <h3><a href="" class="services-link">Сауны, бассейны, бани, фитнес-залы</a></h3>
-              <p class="services-descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
+          <li class="services__item">
+            <article class="article-services article-services--3">
+              <h3><a href="#" class="article-services__link">Сауны, бассейны, бани, фитнес-залы</a></h3>
+              <p class="article-services__descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
             </article>
           </li>
-          <li class="services-list-item">
-            <article class="services-preview servises-4">
-              <h3><a href="" class="services-link">Охраняемые автомобильные стоянки</a></h3>
-              <p class="services-descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
+          <li class="services__item">
+            <article class="article-services article-services--4">
+              <h3><a href="#" class="article-services__link">Охраняемые автомобильные стоянки</a></h3>
+              <p class="article-services__descr">Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;формированию позиции</p>
             </article>
           </li>
-          
         </ul>
       </div>
     </section>
     <section id="advantages" class="section advantages">
       <div class="container">
-        <h2 class="section-title">Преимущества</h2>
-        <ul class="list-reset flex advantages-list">
-          <li class="advantages-list-item advantages-1">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+        <h2 class="advantages__title section-title">Преимущества</h2>
+        <ul class="advantages__list list-reset flex">
+          <li class="advantages__item advantages__item--1">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Идейные соображения высшего порядка,а&nbsp;также постоянный количественный рост
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-2">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--2">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Значимость этих проблем настолько очевидна, что вопрос остаётся открытым
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-3">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--3">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Таким образом реализация плановых заданий играет важную роль для понимания
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-4">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--4">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Повседневная практика показывает, что сложившаяся структура организации
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-5">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--5">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Равным образом рамки и&nbsp;место обучения кадров способствует подготовки сотрудника
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-6">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--6">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Консультация с&nbsp;активом влечёт за&nbsp;собой процесс внедрения услуг нашего сервиса
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-7">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--7">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Повседневная практика показывает, что дальнейшее развитие различных
               </p>
             </div>
           </li>
-          <li class="advantages-list-item advantages-8">
-            <div class="advatages-descr">
-              <p class="advantages-text">
+          <li class="advantages__item advantages__item--8">
+            <div class="advantages__descr">
+              <p class="advantages__text">
                 Значимость этого настолько очевидна, что консультация наших экспертов помогает
               </p>
             </div>
@@ -167,264 +165,265 @@
     </section>
     <section id="placement" class="section placement">
       <div class="container">
-        <h2 class="section-title">Размещение</h2>
-        <ul class="list-reset flex placement-list">
-          <li class="placement-list-item placement-1">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+        <h2 class="placement__title section-title">Размещение</h2>
+        <ul class="placement__list list-reset flex">
+          <li class="placement__item placement__item--1">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-2">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--2">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-3">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--3">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-4">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--4">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-5">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--5">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-6">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--6">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-7">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--7">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-8">
-            <article class="placement-preview flex">
-              <div class="placement-descr flex">
-                <p class="placement-price"><span class="gray">от</span> <span class="placement-amount">4 698</span> / ночь</p>
-                <div class="placement-rating">
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
-                  <svg class="star-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+          <li class="placement__item placement__item--8">
+            <article class="placement-article flex">
+              <div class="placement-article__descr flex">
+                <p class="placement-article__price"><span class="gray">от</span> <span class="placement-article__amount">4 698</span> / ночь</p>
+                <div class="placement-article__rating">
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star placement-article__star--1" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
+                  <svg class="placement-article__star" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M13.696 6.079a1 1 0 0 0 .254-1.03 1 1 0 0 0-.81-.683l-3.39-.493a.44.44 0 0 1-.334-.242L7.9.56A1 1 0 0 0 7 0a1 1 0 0 0-.9.56L4.584 3.63a.44.44 0 0 1-.334.243l-3.39.492a1 1 0 0 0-.81.684 1 1 0 0 0 .254 1.029l2.452 2.39a.44.44 0 0 1 .128.393l-.578 3.376a.98.98 0 0 0 .218.814c.3.355.821.463 1.238.244l3.032-1.594a.45.45 0 0 1 .412 0l3.032 1.594a.994.994 0 0 0 1.238-.244.98.98 0 0 0 .219-.814l-.58-3.376a.44.44 0 0 1 .128-.392z"/></svg>
                 </div>
               </div>
-              <h3 class="placement-name">Lagoona española</h3>
-              <span class="placement-country gray">Барселона, Испания</span>
-              <button class="btn-reset btn-lagoona">Номера</button>
+              <h3 class="placement-article__name">Lagoona española</h3>
+              <span class="placement-article__country gray">Барселона, Испания</span>
+              <button class="btn-reset btn">Номера</button>
             </article>
           </li>
-          <li class="placement-list-item placement-9 flex">
-            <a href="#" class="placement-variants">Посмотреть все варианты</a>
+          <li class="placement__item placement__item--9 flex">
+            <article class="placement-article">
+            <a href="#" class="placement-article__all-variants">Посмотреть все варианты</a>
+            </article>
           </li>
         </ul>
       </div>
     </section>
-    <section id="wont-tour" class="section wont-tour">
-      <div class="container wont-tour-container">
-        <h2 class="section-title">Хочу тур</h2>
-        <form action="https://httpbin.org/post" class="wont-tour-form" method="post">
-          <table class="wont-tour-table">
-              <tr>
-                <td class="wont-tour-caption">Город вылета</td>
-                <td class="wont-tour-caption">Страна</td>
-                <td class="wont-tour-caption">Дата прибытия</td>
-                <td class="wont-tour-caption">Ночей</td>
-                <td class="wont-tour-caption">Туристы</td>
-                <td class="wont-tour-caption" rowspan="2"><button class="btn-reset btn-lagoona wont-tour-btn">Найти</button></td>
-              </tr>
-              <tr>
-                <td class="wont-tour-td">
-                  <select name="city" class="wont-tour-form-city">
-                    <option value="moscow">Москва</option>
-                    <option value="spb" selected>Санкт-Петербург</option>
-                    <option value="cairo">Каир</option>
-                    <option value="antalya">Анталия</option>
-                    <option value="limassol">Лимассол</option>
-                    <option value="kyiv">Киев</option>
-                    <option value="minsk">Минск</option>
-                  </select>
-                </td>
-                <td class="wont-tour-td">
-                  <select name="country" class="wont-tour-form-country">
-                    <option value="russia">Россия</option>
-                    <option value="egipt">Египет</option>
-                    <option value="turkey">Турция</option>
-                    <option value="sуprus">Кипр</option>
-                    <option value="ukraine">Украина</option>
-                    <option value="belarus">Белоруссия</option>
-                  </select>
-                </td>
-                <td class="wont-tour-td"><input type="date" name="date" class="wont-tour-form-date"></td>
-                <td class="wont-tour-td"><input type="number" name="nights" value="1" min="1" max="21" class="wont-tour-form-nights"></td>
-                <td class="wont-tour-td"><input type="number" name="tourists" value="1" min="1" max="6" class="wont-tour-form-tourists"></td>
-                
-              </tr>
+    <section id="want-tour" class="section want-tour">
+      <div class="container">
+        <h2 class="want-tour__title section-title">Хочу тур</h2>
+        <form class="want-tour__form form-tour"  action="https://httpbin.org/post" method="post">
+          <table class="form-tour__table">
+            <tr>
+              <td class="form-tour__caption">Город вылета</td>
+              <td class="form-tour__caption">Страна</td>
+              <td class="form-tour__caption">Дата прибытия</td>
+              <td class="form-tour__caption">Ночей</td>
+              <td class="form-tour__caption">Туристы</td>
+              <td class="form-tour__caption" rowspan="2"><button class="form-tour__btn btn-reset btn">Найти</button></td>
+            </tr>
+            <tr>
+              <td class="form-tour__td">
+                <select name="city" class="form-tour__city">
+                  <option value="moscow">Москва</option>
+                  <option value="spb" selected>Санкт-Петербург</option>
+                  <option value="cairo">Каир</option>
+                  <option value="antalya">Анталия</option>
+                  <option value="limassol">Лимассол</option>
+                  <option value="kyiv">Киев</option>
+                  <option value="minsk">Минск</option>
+                </select>
+              </td>
+              <td class="form-tour__td">
+                <select name="country" class="form-tour__country">
+                  <option value="russia">Россия</option>
+                  <option value="egipt">Египет</option>
+                  <option value="turkey">Турция</option>
+                  <option value="sуprus">Кипр</option>
+                  <option value="ukraine">Украина</option>
+                  <option value="belarus">Белоруссия</option>
+                </select>
+              </td>
+              <td class="form-tour__td"><input id="date" class="form-tour__date" type="date" name="date" aria-label="Дата прибытия"></td>
+              <td class="form-tour__td"><input id="nights" class="form-tour__nights" type="number" name="nights" value="1" min="1" max="21" aria-label="Колличество ночей"></td>
+              <td class="form-tour__td"><input id="tourists" class="form-tour__tourists" type="number" name="tourists" value="1" min="1" max="6" aria-label="Колличество туристов"></td>
+            </tr>
           </table>
         </form>
       </div>
     </section>
     <section id="contacts" class="section contacts">
       <div class="container">
-        <h2 class="section-title">Контакты</h2>
-        <div class="contacts-container flex">
-          <div class="contacts-container-left">
-            <address class="contacts-addres">
-              <table class="contacts-table">
-                <tr class="contacts-tr-margins">
-                  <td class="contacts-td-strong contacts-first">Адрес</td>
-                  <td class="contacts-td-data contacts-first">Москва, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</td>
+        <h2 class="contacts__title section-title">Контакты</h2>
+        <div class="contacts__wrapper flex">
+          <div class="contacts__left">
+            <address class="contacts__address address">
+              <table class="address__table">
+                <tr class="address__tr">
+                  <td class="address__label address__label--first">Адрес</td>
+                  <td class="address__data address__data--first">Москва, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</td>
                 </tr>
-                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
+                <tr class="address__line"><td colspan="2"></td></tr>
                 <tr>
-                  <td class="contacts-td-strong">Телефоны</td>
-                  <td class="contacts-td-data">
-                    <a href="tel:+74995356434" class="link-lagoona">+7 499 535-64-34</a>
-                    <a href="tel:+74950050544" class="link-lagoona">+7 495 005-05-44</a>
+                  <td class="address__label">Телефоны</td>
+                  <td class="address__data">
+                    <a href="tel:+74995356434" class="link">+7 499 535-64-34</a>
+                    <a href="tel:+74950050544" class="link">+7 495 005-05-44</a>
                   </td>
                 </tr>
-                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
+                <tr class="address__line"><td colspan="2"></td></tr>
                 <tr>
-                  <td class="contacts-td-strong">Email</td>
-                  <td class="contacts-td-data">
-                    <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a>
-                    <div class="contacts-mail-descr">по&nbsp;вопросам бронирования</div>
-                    <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a>
-                    <div class="contacts-mail-descr">по&nbsp;вопросам сотрудничества</div>
+                  <td class="address__label">Email</td>
+                  <td class="address__data">
+                    <a href="mailto:lg.oona@mail.ru" class="link">lg.oona@mail.ru</a>
+                    <div class="address__descr">по&nbsp;вопросам бронирования</div>
+                    <a href="mailto:lg.oona@mail.ru" class="link">lg.oona@mail.ru</a>
+                    <div class="address__descr address__descr--cooperation">по&nbsp;вопросам сотрудничества</div>
                   </td>
                 </tr>
-                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
+                <tr class="address__line"><td colspan="2"></td></tr>
                 <tr>
-                  <td class="contacts-td-strong">График</td>
-                  <td class="contacts-td-data">Понедельник-пятница, с&nbsp;10:00 до&nbsp;19:00</td>
+                  <td class="address__label">График</td>
+                  <td class="address__data">Понедельник-пятница, с&nbsp;10:00 до&nbsp;19:00</td>
                 </tr>
-                <tr class="contacts-tr-line"><td colspan="2"></td></tr>
+                <tr class="address__line"><td colspan="2"></td></tr>
                 <tr>
-                  <td colspan="2" class="contacts-td-data"><button class="btn-reset btn-lagoona contacts-btn">Построить&nbsp;маршрут</button></td>
+                  <td colspan="2" class="address__data"><button class="btn btn-reset btn--contacts">Построить&nbsp;маршрут</button></td>
                 </tr>
               </table>
             </address>
           </div>
-          <div class="contacts-container-right">&nbsp;</div>
+          <div class="contacts__right">&nbsp;</div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="section footer">
-    <div class="container container-footer flex">
-      <div class="footer-descr">
-        <p class="footer-copyright">&copy;&nbsp;2012&ndash;2020 Управляющая компания Объединённой сети &laquo;Лагуна Хотелс&raquo;</p>
-        <p class="footer-text">Представленная на&nbsp;сайте информация носит справочный характер и&nbsp;не&nbsp;является публичной офертой</p>
-        <a href="#" class="link-lagoona">Пользовательское соглашение</a>
+    <div class="container flex">
+      <div class="footer__descr">
+        <p class="footer__copyright">&copy;&nbsp;2012&ndash;2020 Управляющая компания Объединённой сети &laquo;Лагуна Хотелс&raquo;</p>
+        <p class="footer__text">Представленная на&nbsp;сайте информация носит справочный характер и&nbsp;не&nbsp;является публичной офертой</p>
+        <a href="#" class="link">Пользовательское соглашение</a>
       </div>
-      <address class="footer-addres">
-        <p class="footer-addres-text">11710, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</p>
-        <div class="footer-phons">
-          <a href="tel:+74995356434" class="link-lagoona">+7 499 535-64-34</a><br>
-          <a href="tel:+74950050544" class="link-lagoona">+7 495 005-05-44</a>
+      <address class="footer__address">
+        <p class="footer__text footer__text--address">11710, улица Юности, дом 5&nbsp;строение&nbsp;4, офис&nbsp;2</p>
+        <div class="footer__phones">
+          <a href="tel:+74995356434" class="link">+7 499 535-64-34</a><br>
+          <a href="tel:+74950050544" class="link">+7 495 005-05-44</a>
         </div>
-        <div class="footer-mail">
-          <a href="mailto:lg.oona@mail.ru" class="link-lagoona">lg.oona@mail.ru</a><br>
-          <a href="mailto:hotels.ln@mail.ru" class="link-lagoona">hotels.ln@mail.ru</a>
+        <div class="footer__email">
+          <a href="mailto:lg.oona@mail.ru" class="link">lg.oona@mail.ru</a><br>
+          <a href="mailto:hotels.ln@mail.ru" class="link">hotels.ln@mail.ru</a>
         </div>
       </address>
-      <div class="contacts-messengers">
-        <ul class="list-reset contacts-list">
-          <li class="contacts-list-item"></li>
-          <li class="contacts-list-item"></li>
-          <li class="contacts-list-item"></li>
+      <div class="footer__messengers messengers">
+        <ul class="messengers__list list-reset">
+          <li class="messengers__item"></li>
+          <li class="messengers__item"></li>
+          <li class="messengers__item"></li>
         </ul>
       </div>
     </div>
